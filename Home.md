@@ -1,4 +1,4 @@
 Welcome to the Quiz wiki!
 
-Here is a compiled version for OS X.
+A compiled version for OS X if here:
 [Quiz.dmg](https://kvicktajm.se/Quiz.dmg)
