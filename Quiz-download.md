@@ -1,5 +1,3 @@
-Welcome to the Quiz wiki!
-
 Quiz is compiled for OS X and can be downloaded from here: 
 [Quiz.dmg](https://kvicktajm.se/Quiz.dmg)
 <p>
